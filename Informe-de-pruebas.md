@@ -71,11 +71,11 @@ La lógica de negocio (`RiegoServiceImpl` y `LecturaInvernadero`) está al 100 %
 
 **Surefire** (`target/site/surefire-report.html`): 403 tests, 100 % de éxito, con el identificador de cada caso.
 
-![<img width="1618" height="692" alt="image" src="https://github.com/user-attachments/assets/039bda1a-6d2a-43f9-b68d-6c4a7f4a4a9e" />]
+<img width="1618" height="692" alt="image" src="https://github.com/user-attachments/assets/039bda1a-6d2a-43f9-b68d-6c4a7f4a4a9e" />
 
 **JaCoCo** (`target/site/jacoco/index.html`): cobertura por paquete.
 
-![<img width="1577" height="150" alt="image" src="https://github.com/user-attachments/assets/3c63eae0-6875-4052-95be-1d04918b33cc" />]
+<img width="1577" height="150" alt="image" src="https://github.com/user-attachments/assets/3c63eae0-6875-4052-95be-1d04918b33cc" />
 
 ## Informes completos
 
