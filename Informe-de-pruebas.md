@@ -1,4 +1,4 @@
-# Informe de pruebas
+﻿# Informe de pruebas
 
 **Problema 3 · Riego de invernaderos** · Paso 3: **Pareja 2 (Pedro de la Fuente Pintado y Pablo Sánchez Orozco)**
 
@@ -108,4 +108,6 @@ Se usó una herramienta de IA como apoyo para preparar este Paso 3: **Claude** (
 
 Los resultados esperados no los decide la IA: son los de los CSV de la Pareja 1.
 
-**Qué hicimos nosotros:** Pedro descargó y ejecutó los tests, comprobó los resultados con `mvnw clean verify site`, hizo los commits y subió la rama, hizo las capturas y esta página; Pablo la revisó.
+**Qué hicimos nosotros:** Pedro descargó y ejecutó los tests, comprobó los resultados con `mvnw clean verify site`, hizo los commits y subió la rama, hizo las capturas y esta página; Pablo revisó las
+    pruebas comparando los CSV con docs/paso2 y comprobando los 352 casos con Claude, mientras Pedro ejecutó los 403 tests con Maven (./mvnw clean verify
+    site).
