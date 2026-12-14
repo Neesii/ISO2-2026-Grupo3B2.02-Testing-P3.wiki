@@ -69,13 +69,19 @@ La lógica de negocio (`RiegoServiceImpl` y `LecturaInvernadero`) está al 100 %
 
 ## Capturas
 
-**Surefire** (`target/site/surefire-report.html`): 403 tests, 100 % de éxito, con el identificador de cada caso.
+Generadas a partir de los informes de la rama `hotfix` (`mvnw clean verify site`).
 
-<img width="1618" height="692" alt="image" src="https://github.com/user-attachments/assets/039bda1a-6d2a-43f9-b68d-6c4a7f4a4a9e" />
+**Surefire** (`target/site/surefire-report.html`): 403 tests, 0 errores, 0 fallos, 100 % de éxito, con una clase por apartado del PDF.
 
-**JaCoCo** (`target/site/jacoco/index.html`): cobertura por paquete.
+![Informe de Surefire del Paso 3 del P3: 403 tests en verde](imagenes/informe-surefire.png)
 
-<img width="1577" height="150" alt="image" src="https://github.com/user-attachments/assets/3c63eae0-6875-4052-95be-1d04918b33cc" />
+**JaCoCo** (`target/site/jacoco/index.html`): 100 % de instrucciones (551 de 551) y de ramas (63 de 63) en los tres paquetes.
+
+![Informe de JaCoCo del Paso 3 del P3: cobertura por paquete](imagenes/informe-jacoco.png)
+
+**JaCoCo, paquete `dominio`:** cobertura por clase de la lógica de riego (`RiegoServiceImpl`, `LecturaInvernadero` y las excepciones).
+
+![Informe de JaCoCo del paquete dominio: cobertura por clase](imagenes/informe-jacoco-dominio.png)
 
 ## Informes completos
 
